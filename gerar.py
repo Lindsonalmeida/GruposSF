@@ -3,6 +3,7 @@ import re, os, json, html
 BASE = 'https://desentupidorasf.pages.dev'
 idx = open('index.html', encoding='utf-8').read()
 css = re.search(r'<style>.*?</style>', idx, re.S).group(0)
+etiqueta = re.search(r'<!-- Etiqueta do Google Ads.*?<!-- fim da etiqueta -->', idx, re.S).group(0)
 header = re.search(r'<header class="top">.*?</header>', idx, re.S).group(0)
 footer = re.search(r'<footer>.*?</footer>', idx, re.S).group(0)
 tail = idx[idx.index('<a class="wpp wa"'):]
@@ -64,6 +65,7 @@ def page(path, title, desc, h1, body, crumbs, extra_ld):
     doc = f'''<!doctype html>
 <html lang="pt-BR">
 <head>
+{etiqueta}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
