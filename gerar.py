@@ -87,7 +87,7 @@ def page(path, title, desc, h1, body, crumbs, extra_ld):
 <body>
 {header}
 <main>
-<section class="hero ph"><div class="wrap"><div class="bc">{bc}</div><h1>{h1}</h1><p class="lead">{html.escape(desc)}</p>
+<section class="hero ph"><div class="wrap"><div class="bc">{bc}</div><span class="tag"><i></i> Atendimento 24 horas</span><h1>{h1}</h1><p class="lead">{html.escape(desc)}</p>
 <div class="ctas"><a class="btn btn-wpp wa" href="#">Pedir orçamento no WhatsApp</a><a class="btn btn-ghost" href="tel:+5598920105710">Ligar: (98) 92010-5710</a></div></div></section>
 <section><div class="wrap art">{body}</div></section>
 </main>
